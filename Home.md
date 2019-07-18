@@ -1,1 +1,1 @@
-Mongo basics
+- [Mongo basics](https://github.com/kathcode/Tutorials-summary/wiki/Mongo-basics)
