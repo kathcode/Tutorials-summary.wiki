@@ -216,7 +216,3 @@ _- Model instance methods:_
 > `joe.set("name", "Alex");`
 
 **_save:_**
-
----
-
-35
